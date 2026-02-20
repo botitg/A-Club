@@ -1,0 +1,20 @@
+@mixin title($color, $weight) {
+    color: $color;
+    font-weight: $weight;
+    font-size: 80px;
+}
+@mixin content($color, $weight) {
+    color: $color;
+    font-weight: $weight;
+    font-size: 24px;
+}
+@mixin section-Title($color, $weight) {
+    color: $color;
+    font-weight: $weight;
+    font-size: 24px;
+}
+@mixin text($color, $weight) {
+    color: $color;
+    font-weight: $weight;
+    font-size: 18px;
+}
